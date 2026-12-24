@@ -25,6 +25,7 @@ An awesome list for water and wastewater related applications
 
 * [**tidywater**](https://github.com/BrownandCaldwell-Public/tidywater) Tidywater incorporates published water chemistry and empirical models in a standard format. The modular functions allow for building custom, comprehensive drinking water treatment processes. Functions are designed to work in a tidyverse workflow.
 
+* [**HydroCore-RO**](https://github.com/sagirsifawa/hydrocore-ro) Open-source industrial Brackish Water Reverse Osmosis (BWRO) process simulation, PHREEQC-aligned multi-mineral scaling, auto-calibration, and constrained multi-variable optimization platform in Python and Streamlit.
 
 ## Hydraulic 
 * [**EPANET**](https://github.com/OpenWaterAnalytics/EPANET) EPANET is an industry-standard program for modeling the hydraulic and water quality behavior of water distribution system pipe networks. 
