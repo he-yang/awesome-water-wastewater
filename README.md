@@ -65,6 +65,10 @@ An awesome list for water and wastewater related applications
     8. Ion Exchange Design Software (IonExDesign) Version 1.0.0
     9. Software to Estimate Physical Properties (StEPP) Version 1.0
     
+## Consumer Tools
+
+* [**GoccIA**](https://goccia.org) Free open-source Italian web tool that assigns a deterministic 1-99 score to tap-water analyses, based on EU Directive 2020/2184 (D.Lgs. 18/2023) legal limits and WHO/EFSA ideal ranges. No login. Repo: https://github.com/tutor-sicurezza/goccia (MIT).
+
 ## Database
 
 * [**CompTox Chemicals Dashboard**](https://comptox.epa.gov/dashboard/) Search 1,200,059 Chemicals
